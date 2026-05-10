@@ -1,0 +1,10 @@
+routers:
+  app:
+    rule: "Host(`example.com`) && PathPrefix(`/`)"
+    service: "app"
+
+services:
+  app:
+    servers:
+      - url: "http://localhost:5000"
+      - url: "http://localhost:5001"
